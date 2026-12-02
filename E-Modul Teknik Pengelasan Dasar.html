@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>E-Modul Teknik Pengelasan Dasar</title>
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f6f4f0;--card:#fff;--tx:#1f2328;--mut:#5d646c;--pri:#c2410c;--pri2:#fff3eb;--bd:#e4ded5;--ok:#15803d;--bad:#b91c1c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171a;--card:#1f2226;--tx:#ececec;--mut:#a0a7ae;--pri:#fb923c;--pri2:#2b2118;--bd:#33383d;--ok:#4ade80;--bad:#f87171}}
+:root[data-theme="dark"]{--bg:#15171a;--card:#1f2226;--tx:#ececec;--mut:#a0a7ae;--pri:#fb923c;--pri2:#2b2118;--bd:#33383d;--ok:#4ade80;--bad:#f87171}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:76px}
+main{max-width:680px;margin:0 auto;padding:16px}
+.hero{background:linear-gradient(135deg,#9a3412,#ea580c);color:#fff;border-radius:18px;padding:24px 20px}
+.hero small{opacity:.85;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+.hero h1{font-size:22px;line-height:1.3;margin:8px 0}
+.hero p{margin:4px 0;font-size:14px;opacity:.92}
+h2{font-size:20px;margin:6px 0 12px}
+h3{font-size:16px;margin:18px 0 6px;color:var(--pri)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin:12px 0}
+.tip{background:var(--pri2);border-left:4px solid var(--pri);border-radius:8px;padding:10px 12px;margin:12px 0;font-size:15px}
+ul,ol{padding-left:22px;margin:6px 0}li{margin:4px 0}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:420px}
+th,td{border:1px solid var(--bd);padding:8px;text-align:left;vertical-align:top}
+th{background:var(--pri2)}
+.btn{display:inline-block;background:var(--pri);color:#fff;border:0;border-radius:10px;padding:12px 18px;font:600 15px inherit;font-family:inherit;margin-top:10px;cursor:pointer}
+[data-theme="dark"] .btn,.btn.alt{color:#111}
+.btn.ghost{background:transparent;color:var(--pri);border:1px solid var(--pri)}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--bd);display:flex;overflow-x:auto;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));z-index:5}
+nav button{flex:0 0 auto;min-width:64px;background:none;border:0;color:var(--mut);font:600 11px system-ui;padding:6px 8px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:2px}
+nav button span{font-size:19px}
+nav button.on{color:var(--pri);background:var(--pri2)}
+.opt{display:block;width:100%;text-align:left;background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;margin:6px 0;font:15px inherit;font-family:inherit}
+.opt.ok{border-color:var(--ok);background:rgba(22,163,74,.12)}
+.opt.no{border-color:var(--bad);background:rgba(220,38,38,.1)}
+.exp{font-size:14px;color:var(--mut);margin-top:6px}
+.bar{height:10px;background:var(--bd);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pri);width:0;transition:width .3s}
+label.ck{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--bd)}
+label.ck input{width:22px;height:22px;margin-top:2px;accent-color:var(--pri);flex:0 0 auto}
+.step{display:flex;gap:10px;margin:8px 0}.step b{background:var(--pri);color:#fff;border-radius:50%;width:26px;height:26px;flex:0 0 26px;display:grid;place-items:center;font-size:13px}
+.fig{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px;margin:12px 0}.fig svg{width:100%;height:auto;display:block;color:var(--tx)}.fig figcaption{font-size:13px;color:var(--mut);text-align:center;padding-top:4px}
+.sv text{fill:currentColor;font:11px system-ui,sans-serif;text-anchor:middle}.sv .pl{fill:#9ca3af}.sv .bd{fill:var(--pri)}.sv .ln{stroke:currentColor;fill:none;stroke-width:2}.sv .bx{fill:none;stroke:currentColor;stroke-width:2}.sv .el{stroke:var(--pri);stroke-width:4;stroke-linecap:round}.sv .ar{stroke:var(--ok);stroke-width:2;fill:none}
+a.btn{text-decoration:none}.f{width:100%;padding:11px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:16px;font-family:inherit;margin:4px 0 10px}
+.lk{display:flex;gap:6px;margin:6px 0 14px}.lk label{flex:1;position:relative}.lk input{position:absolute;opacity:0}.lk span{display:block;text-align:center;padding:10px 0;border:1px solid var(--bd);border-radius:10px;font-weight:600}.lk input:checked+span{background:var(--pri);color:#fff;border-color:var(--pri)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav"></nav>
+<script>
+var P=[
+{id:"home",ic:"🏠",t:"Beranda"},
+{id:"guide",ic:"📖",t:"Petunjuk"},
+{id:"k3",ic:"🦺",t:"K3 & APD"},
+{id:"alat",ic:"🔧",t:"Alat & Mesin"},
+{id:"elek",ic:"⚡",t:"Elektroda"},
+{id:"teknik",ic:"🔥",t:"Teknik Las"},
+{id:"pos",ic:"📐",t:"Posisi 2G–4G"},
+{id:"cacat",ic:"🔍",t:"Cacat Las"},
+{id:"video",ic:"▶️",t:"Video"},
+{id:"ready",ic:"✅",t:"Kesiapan"},
+{id:"quiz",ic:"📝",t:"Latihan"},
+{id:"angket",ic:"📋",t:"Angket"},
+{id:"end",ic:"📚",t:"Penutup"}];
+var C={};
+C.home=function(){return '<div class="hero"><small>E-Modul Pembelajaran</small><h1>Teknik Pengelasan Dasar</h1><p>Penerapan media e-modul untuk meningkatkan kesiapan praktik siswa</p><p><b>SMKN 1 Katapang</b></p><p>Kelas X · Teknik Pengelasan / Fabrikasi Logam</p></div>'+
+'<div class="card"><h3 style="margin-top:0">Capaian Pembelajaran</h3><p>Siswa mampu menerapkan keselamatan kerja, mengenali peralatan dan bahan las busur listrik (SMAW), serta melakukan pengelasan dasar pada posisi datar (1G/1F) sesuai prosedur.</p>'+
+'<h3>Tujuan Pembelajaran</h3><ol><li>Menjelaskan K3 dan APD pengelasan.</li><li>Mengidentifikasi peralatan dan mesin las SMAW.</li><li>Memilih elektroda dan mengatur arus las.</li><li>Menjelaskan teknik membuat jalur las.</li><li>Mengenali cacat las dan penyebabnya.</li></ol>'+
+'<button class="btn" onclick="go(\'guide\')">Mulai Belajar</button></div>'+
+'<div class="card"><b>Progres belajar</b><div class="bar" style="margin-top:8px"><i id="pg"></i></div><div class="exp" id="pgt"></div></div>';};
+C.guide=function(){return '<h2>Petunjuk Penggunaan</h2><div class="card"><ol><li>Buka e-modul lewat tautan di smartphone, tidak perlu mengunduh aplikasi.</li><li>Gunakan menu di bagian bawah layar untuk berpindah materi (geser menu ke kanan bila belum terlihat semua).</li><li>Pelajari materi secara berurutan: K3, alat dan mesin, elektroda, teknik las, cacat las.</li><li>Kerjakan <b>Latihan</b> setelah selesai membaca materi.</li><li>Isi <b>Cek Kesiapan Praktik</b> sebelum masuk bengkel.</li><li>Tanyakan kepada guru bila ada materi yang belum dipahami.</li></ol></div><div class="tip">Putar ponsel ke posisi lanskap saat membaca tabel yang lebar.</div>';};
+C.k3=function(){return '<h2>1. K3 dan APD Pengelasan</h2><div class="card"><p>Pengelasan memiliki bahaya berupa sinar busur (UV/IR), percikan logam panas, asap las (fume), sengatan listrik, dan kebakaran. Keselamatan dan Kesehatan Kerja (K3) wajib dipatuhi sebelum, saat, dan sesudah praktik.</p>'+
+'<h3>Alat Pelindung Diri (APD)</h3><div class="wrap"><table><tr><th>APD</th><th>Fungsi</th></tr><tr><td>Helm/topeng las (lensa shade 10–12)</td><td>Melindungi mata dan wajah dari sinar busur dan percikan</td></tr><tr><td>Sarung tangan kulit</td><td>Melindungi tangan dari panas dan listrik</td></tr><tr><td>Apron kulit &amp; baju kerja lengan panjang</td><td>Melindungi tubuh dari percikan</td></tr><tr><td>Sepatu safety</td><td>Melindungi kaki dari benda jatuh dan logam panas</td></tr><tr><td>Kacamata bening</td><td>Dipakai saat memukul terak (chipping) dan menggerinda</td></tr></table></div>'+
+'<h3>Aturan Keselamatan</h3><ul><li>Pastikan area kerja kering, berventilasi, dan bebas bahan mudah terbakar.</li><li>Periksa kabel dan penjepit massa; jangan gunakan kabel yang terkelupas.</li><li>Jangan menyentuh benda kerja panas tanpa sarung tangan.</li><li>Jangan melihat busur las tanpa topeng, dan beri tahu orang sekitar sebelum menyalakan busur.</li><li>Matikan mesin setelah selesai dan rapikan peralatan.</li></ul></div><div class="tip"><b>Ingat:</b> Tidak memakai APD lengkap berarti tidak boleh praktik.</div>';};
+C.alat=function(){return '<h2>2. Peralatan dan Mesin Las SMAW</h2><div class="card"><p>SMAW (<i>Shielded Metal Arc Welding</i>) atau las busur listrik elektroda terbungkus adalah proses las yang paling umum di bengkel SMK. Panas berasal dari busur listrik antara elektroda dan benda kerja.</p>'+
+FIG.rangkaian+'<h3>Mesin Las</h3><ul><li><b>Trafo las (AC):</b> murah, sederhana, cocok untuk pemula.</li><li><b>Rectifier / inverter (DC):</b> busur lebih stabil, polaritas dapat diatur (DCEP/DCEN).</li></ul>'+
+'<h3>Perlengkapan Pendukung</h3><div class="wrap"><table><tr><th>Alat</th><th>Kegunaan</th></tr><tr><td>Kabel elektroda &amp; kabel massa</td><td>Mengalirkan arus ke elektroda dan benda kerja</td></tr><tr><td>Elektrode holder</td><td>Menjepit elektroda</td></tr><tr><td>Palu terak</td><td>Melepas terak (slag) pada jalur las</td></tr><tr><td>Sikat kawat</td><td>Membersihkan sisa terak dan kotoran</td></tr><tr><td>Tang jepit &amp; meja las</td><td>Memegang dan menumpu benda kerja</td></tr><tr><td>Gerinda tangan</td><td>Membersihkan permukaan dan meratakan</td></tr></table></div></div>';};
+C.elek=function(){return '<h2>3. Elektroda dan Pengaturan Arus</h2><div class="card"><h3 style="margin-top:0">Kode Elektroda E6013</h3><div class="wrap"><table><tr><th>Kode</th><th>Arti</th></tr><tr><td>E</td><td>Elektroda untuk las busur listrik</td></tr><tr><td>60</td><td>Kekuatan tarik minimum 60 ksi (±420 MPa)</td></tr><tr><td>1</td><td>Dapat digunakan di semua posisi</td></tr><tr><td>3</td><td>Jenis selaput dan arus yang dapat dipakai</td></tr></table></div>'+
+'<h3>Pengaturan Arus (pedoman awal)</h3><div class="wrap"><table><tr><th>Diameter elektroda</th><th>Arus (Ampere)</th></tr><tr><td>2,6 mm</td><td>60–90 A</td></tr><tr><td>3,2 mm</td><td>90–130 A</td></tr><tr><td>4,0 mm</td><td>130–180 A</td></tr></table></div><p class="exp">Gunakan rentang ini sebagai acuan awal; ikuti petunjuk produsen elektroda dan arahan guru.</p>'+
+'<h3>Faktor yang memengaruhi</h3><ul><li><b>Tebal pelat:</b> makin tebal, arus makin besar.</li><li><b>Posisi las:</b> posisi vertikal dan atas butuh arus lebih rendah.</li><li><b>Penyimpanan:</b> elektroda harus kering; elektroda lembap menyebabkan porositas.</li></ul></div>';};
+C.teknik=function(){return '<h2>4. Teknik Pengelasan Dasar</h2><div class="card"><h3 style="margin-top:0">Posisi Pengelasan</h3><div class="wrap"><table><tr><th>Kode</th><th>Posisi</th></tr><tr><td>1G / 1F</td><td>Datar (flat)</td></tr><tr><td>2G / 2F</td><td>Horizontal</td></tr><tr><td>3G / 3F</td><td>Vertikal</td></tr><tr><td>4G / 4F</td><td>Atas kepala (overhead)</td></tr></table></div><p class="exp">G = groove (kampuh), F = fillet (sudut). Pemula memulai dari posisi 1G/1F.</p>'+
+FIG.ang+'<h3>Langkah Membuat Jalur Las (Posisi Datar)</h3>'+
+'<div class="step"><b>1</b><div>Siapkan benda kerja, bersihkan karat dan kotoran, lalu pasang penjepit massa.</div></div>'+
+'<div class="step"><b>2</b><div>Pasang elektroda pada holder dan atur arus sesuai diameter elektroda.</div></div>'+
+'<div class="step"><b>3</b><div>Nyalakan busur (gores atau ketuk), lalu tahan jarak busur ±sama dengan diameter inti elektroda.</div></div>'+
+'<div class="step"><b>4</b><div>Miringkan elektroda 60–80° ke arah gerak (sudut kemiringan 10–30° dari tegak lurus).</div></div>'+
+'<div class="step"><b>5</b><div>Gerakkan dengan kecepatan stabil; lebar jalur sekitar 2–3 kali diameter elektroda.</div></div>'+
+'<div class="step"><b>6</b><div>Akhiri dengan mengisi kawah las, lalu bersihkan terak dengan palu dan sikat kawat.</div></div>'+
+'<div class="tip">Dengarkan suara busur: bunyi “mendesis” halus seperti menggoreng menandakan pengaturan yang baik.</div></div>';};
+C.cacat=function(){return '<h2>5. Cacat Las dan Penyebabnya</h2><div class="card">'+FIG.cacat+'<div class="wrap"><table><tr><th>Cacat</th><th>Penyebab</th><th>Pencegahan</th></tr><tr><td>Porositas (lubang gas)</td><td>Elektroda lembap, benda kotor, busur terlalu panjang</td><td>Keringkan elektroda, bersihkan benda, busur pendek</td></tr><tr><td>Undercut (alur di tepi)</td><td>Arus terlalu besar, gerak terlalu cepat</td><td>Turunkan arus, atur kecepatan</td></tr><tr><td>Overlap</td><td>Arus terlalu kecil, gerak terlalu lambat</td><td>Naikkan arus, percepat gerak</td></tr><tr><td>Penetrasi kurang</td><td>Arus rendah, celah sempit</td><td>Naikkan arus, atur celah akar</td></tr><tr><td>Terak terperangkap</td><td>Pembersihan terak tidak sempurna</td><td>Bersihkan tiap lapisan</td></tr><tr><td>Percikan (spatter)</td><td>Arus terlalu tinggi, busur terlalu panjang</td><td>Atur arus dan jarak busur</td></tr><tr><td>Retak</td><td>Pendinginan terlalu cepat, tegangan sisa</td><td>Pemanasan awal, pendinginan perlahan</td></tr></table></div></div><div class="tip">Hasil las yang baik: lebar rata, riak (ripple) rapat dan seragam, tanpa lubang atau retak.</div>';};
+var FIG={};
+FIG.rangkaian='<figure class="fig"><svg class="sv" viewBox="0 0 320 130"><rect class="bx" x="10" y="45" width="80" height="44" rx="6"/><text x="50" y="72">Mesin las</text><path class="ln" d="M90 55H180"/><text x="135" y="47">Kabel elektroda</text><line class="el" x1="180" y1="55" x2="210" y2="94"/><circle cx="211" cy="97" r="4" fill="#facc15"/><text x="250" y="80">Elektroda</text><rect class="pl" x="150" y="100" width="160" height="10"/><text x="255" y="126">Benda kerja</text><path class="ln" d="M160 108V122H50V89"/><text x="105" y="116">Kabel massa</text></svg><figcaption>Gambar 1. Rangkaian las busur listrik SMAW</figcaption></figure>';
+FIG.ang='<figure class="fig"><svg class="sv" viewBox="0 0 320 140"><rect class="pl" x="20" y="100" width="280" height="16" rx="2"/><path class="bd" d="M150 100q10-14 26 0z"/><line class="el" x1="160" y1="100" x2="118" y2="24"/><path class="ln" d="M130 100A30 30 0 0 1 146 74"/><text x="104" y="92">60°–80°</text><text x="118" y="14">Elektroda</text><path class="ar" d="M200 70h80m-8-6l8 6-8 6"/><text x="240" y="60">Arah gerak</text><text x="160" y="134">Benda kerja</text></svg><figcaption>Gambar 2. Sudut elektroda terhadap benda kerja (posisi datar)</figcaption></figure>';
+FIG.pos='<figure class="fig"><svg class="sv" viewBox="0 0 360 110"><rect class="pl" x="10" y="70" width="70" height="8"/><path class="bd" d="M30 70q15-12 30 0z"/><line class="el" x1="45" y1="66" x2="30" y2="25"/><text x="45" y="100">1G Datar</text><rect class="pl" x="131" y="15" width="8" height="70"/><rect class="bd" x="139" y="47" width="14" height="7" rx="3"/><line class="el" x1="146" y1="50" x2="172" y2="42"/><text x="135" y="100">2G Horizontal</text><rect class="pl" x="221" y="15" width="8" height="70"/><rect class="bd" x="229" y="20" width="7" height="60" rx="3"/><line class="el" x1="232" y1="50" x2="260" y2="44"/><text x="225" y="100">3G Vertikal</text><rect class="pl" x="280" y="25" width="70" height="8"/><path class="bd" d="M300 33q15 12 30 0z"/><line class="el" x1="315" y1="42" x2="322" y2="85"/><text x="315" y="104">4G Atas kepala</text></svg><figcaption>Gambar 3. Posisi pengelasan 1G–4G</figcaption></figure>';
+FIG.cacat='<figure class="fig"><svg class="sv" viewBox="0 0 330 100"><rect class="pl" x="10" y="50" width="90" height="20"/><path class="bd" d="M30 50Q55 26 80 50z"/><text x="55" y="92">Baik</text><rect class="pl" x="120" y="50" width="90" height="20"/><path class="bd" d="M140 50Q165 26 190 50z"/><circle cx="140" cy="52" r="3" fill="var(--bad)"/><circle cx="190" cy="52" r="3" fill="var(--bad)"/><text x="165" y="92">Undercut</text><rect class="pl" x="230" y="50" width="90" height="20"/><path class="bd" d="M245 50Q250 28 280 30Q312 30 318 50z"/><circle cx="318" cy="50" r="3" fill="var(--bad)"/><text x="275" y="92">Overlap</text></svg><figcaption>Gambar 4. Penampang jalur las (titik merah = bagian cacat)</figcaption></figure>';
+C.pos=function(){return '<h2>Posisi Pengelasan 2G, 3G, dan 4G</h2>'+FIG.pos+'<div class="card"><p>Pada posisi selain datar, logam cair cenderung menetes karena gravitasi. Kuncinya: arus lebih rendah, busur pendek, dan kawah las kecil yang terkontrol.</p>'+
+'<h3>2G: Horizontal</h3><ul><li>Pelat berdiri, jalur las mengarah mendatar.</li><li>Miringkan elektroda sedikit ke atas (±5–10°) dan ke arah gerak agar cairan tidak menggantung ke bawah.</li><li>Gunakan jalur lurus (<i>stringer</i>) bertumpuk dari bawah ke atas.</li></ul>'+
+'<h3>3G: Vertikal</h3><ul><li><b>Naik (uphill):</b> penetrasi lebih dalam, dipakai untuk pelat tebal dan sambungan struktur.</li><li><b>Turun (downhill):</b> cepat, hanya untuk pelat tipis.</li><li>Elektroda tegak lurus pelat, condong ±5–15° ke atas; gunakan ayunan zig-zag atau segitiga dan berhenti sejenak di tepi untuk mencegah undercut.</li><li>Pilih elektroda 2,6–3,2 mm.</li></ul>'+
+'<h3>4G: Atas Kepala (Overhead)</h3><ul><li>Benda kerja berada di atas kepala, jalur las di sisi bawah.</li><li>Busur sangat pendek, elektroda condong ±10–15° ke arah gerak.</li><li>Gunakan jalur lurus kecil berlapis dan jangan membuat kawah las terlalu lebar.</li><li>Tambah APD: penutup kepala dan leher, serta sarung tangan manset panjang, karena percikan jatuh ke arah tubuh.</li></ul></div>'+
+'<div class="card"><b>Perbandingan Singkat</b><div class="wrap" style="margin-top:8px"><table><tr><th>Posisi</th><th>Arus (dibanding 1G)</th><th>Tantangan utama</th></tr><tr><td>1G</td><td>Acuan</td><td>Menjaga kecepatan stabil</td></tr><tr><td>2G</td><td>Turun ±5–10%</td><td>Logam cair menetes ke bawah</td></tr><tr><td>3G</td><td>Turun ±10–15%</td><td>Kendali kawah dan undercut</td></tr><tr><td>4G</td><td>Turun ±10–15%</td><td>Percikan jatuh dan kolam las menggantung</td></tr></table></div></div><div class="tip">Pengurangan arus di atas adalah pedoman umum. Ikuti petunjuk guru dan lembar data elektroda yang dipakai.</div>';};
+var V=[["Dasar Las SMAW untuk Pemula","Pengenalan mesin, elektroda, dan cara menyalakan busur.","tutorial las SMAW dasar pemula"],["K3 dan APD Pengelasan","Keselamatan kerja dan pemakaian APD di bengkel las.","K3 pengelasan APD las SMK"],["Teknik Jalur Las Posisi Datar 1G","Cara membuat jalur las lurus dan rata.","cara las SMAW posisi 1G jalur lurus"],["Posisi Las 2G, 3G, 4G","Teknik las horizontal, vertikal, dan atas kepala.","las SMAW posisi 2G 3G 4G tutorial"],["Cacat Las dan Cara Mengatasinya","Mengenali undercut, porositas, overlap, dan lainnya.","cacat las SMAW penyebab dan cara mengatasi"]];
+C.video=function(){var h='<h2>Video Pembelajaran</h2><div class="tip">Tombol di bawah membuka hasil pencarian YouTube. Guru atau peneliti dapat mengganti dengan tautan video pilihan (ubah daftar V pada berkas modul).</div>';
+V.forEach(function(v,i){h+='<div class="card"><b>'+(i+1)+'. '+v[0]+'</b><p class="exp" style="margin:4px 0">'+v[1]+'</p><a class="btn" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query='+encodeURIComponent(v[2])+'">▶ Cari di YouTube</a></div>'});return h;};
+var AI=[["Kesiapan Pengetahuan",["Saya memahami prosedur kerja pengelasan SMAW yang akan dipraktikkan.","Saya dapat menyebutkan fungsi alat dan mesin las yang akan digunakan.","Saya mengetahui cara memilih elektroda dan mengatur arus sesuai tebal pelat.","Saya memahami penyebab dan cara mencegah cacat las.","Saya memahami teknik dan sudut elektroda pada posisi yang akan dipraktikkan."]],
+["Kesiapan Keterampilan",["Saya mampu menyalakan dan mempertahankan busur las dengan baik.","Saya mampu mengatur arus mesin las sesuai elektroda.","Saya mampu menjaga sudut dan kecepatan gerak elektroda.","Saya mampu membersihkan terak dan memeriksa hasil las.","Saya mampu menyiapkan benda kerja sebelum dilas."]],
+["Kesiapan K3 dan Perlengkapan",["Saya akan memakai APD lengkap saat praktik.","Saya memeriksa kondisi kabel dan mesin las sebelum digunakan.","Saya memastikan area kerja bersih dan bebas bahan mudah terbakar.","Saya mengetahui tindakan bila terjadi kecelakaan kerja di bengkel.","Saya telah menyiapkan alat dan bahan sebelum praktik dimulai."]],
+["Kesiapan Mental dan Sikap",["Saya merasa percaya diri untuk mulai praktik las.","Saya bersemangat mengikuti praktik pengelasan.","Saya tenang dan fokus saat bekerja dengan peralatan las.","Saya bersedia mengikuti prosedur dan arahan guru.","Saya bertanggung jawab merapikan alat setelah praktik."]]];
+function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;")}
+C.angket=function(){var a=st.ag||[],h='<h2>Angket Kesiapan Praktik</h2><div class="card"><p>Angket ini terdiri atas 20 pernyataan tentang kesiapanmu sebelum praktik pengelasan. Jawablah jujur, tidak ada jawaban benar atau salah.</p><p class="exp"><b>Skala:</b> 1 = Sangat Tidak Setuju, 2 = Tidak Setuju, 3 = Setuju, 4 = Sangat Setuju.</p>'+
+'<label>Nama</label><input class="f" value="'+esc(st.nm)+'" oninput="fi(\'nm\',this.value)"><label>Kelas</label><input class="f" value="'+esc(st.kl)+'" oninput="fi(\'kl\',this.value)"><label>Tahap pengisian</label><select class="f" onchange="fi(\'th\',this.value)"><option '+(st.th=="Posttest (sesudah e-modul)"?"":"selected")+'>Pretest (sebelum e-modul)</option><option '+(st.th=="Posttest (sesudah e-modul)"?"selected":"")+'>Posttest (sesudah e-modul)</option></select></div>';
+var n=0;AI.forEach(function(g){h+='<div class="card"><h3 style="margin-top:0">'+g[0]+'</h3>';g[1].forEach(function(t){var i=n++;h+='<div><div>'+(i+1)+'. '+t+'</div><div class="lk">';for(var v=1;v<=4;v++)h+='<label><input type="radio" name="a'+i+'" '+(a[i]==v?'checked':'')+' onchange="sa('+i+','+v+')"><span>'+v+'</span></label>';h+='</div></div>'});h+='</div>'});
+h+='<div class="card"><div class="exp" id="an">'+a.filter(Boolean).length+' / 20 terjawab</div><button class="btn" onclick="hit()">Lihat Hasil</button> <button class="btn ghost" onclick="ra()">Isi Ulang</button><div id="res"></div></div>';return h;};
+function fi(k,v){st[k]=v;save()}
+function sa(i,v){st.ag=st.ag||[];st.ag[i]=v;save();var e=document.getElementById("an");if(e)e.textContent=st.ag.filter(Boolean).length+" / 20 terjawab"}
+function ra(){st.ag=[];save();show("angket")}
+function hit(){var a=st.ag||[],r=document.getElementById("res"),n=a.filter(Boolean).length;if(n<20){r.innerHTML='<div class="tip">Masih ada '+(20-n)+' pernyataan yang belum dijawab.</div>';return}
+var t=0,sub=[],k=0;AI.forEach(function(g){var s=0;g[1].forEach(function(){s+=a[k++]});sub.push(g[0]+": "+s+"/20");t+=s});
+var p=Math.round(t/80*100),kat=p>=81?"Sangat Siap":p>=61?"Siap":p>=41?"Cukup Siap":"Kurang Siap";
+var tx="ANGKET KESIAPAN PRAKTIK PENGELASAN DASAR\nNama: "+(st.nm||"-")+"\nKelas: "+(st.kl||"-")+"\nTahap: "+(st.th||"Pretest (sebelum e-modul)")+"\nSkor total: "+t+"/80 ("+p+"%) - "+kat+"\n"+sub.join("\n")+"\nJawaban 1-20: "+a.join(",");
+r.innerHTML='<h3>Skor: '+t+' / 80 ('+p+'%)</h3><p><b>Kategori: '+kat+'</b></p><p class="exp">Kirimkan hasil ini kepada peneliti sesuai arahan guru.</p><textarea id="rtx" class="f" rows="9" readonly>'+esc(tx)+'</textarea><button class="btn" onclick="cp()">Salin Hasil</button> <a class="btn ghost" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(tx)+'">Kirim via WhatsApp</a><div class="wrap" style="margin-top:12px"><table><tr><th>Persentase</th><th>Kategori</th></tr><tr><td>81–100%</td><td>Sangat Siap</td></tr><tr><td>61–80%</td><td>Siap</td></tr><tr><td>41–60%</td><td>Cukup Siap</td></tr><tr><td>25–40%</td><td>Kurang Siap</td></tr></table></div>'}
+function cp(){var e=document.getElementById("rtx");e.select();try{navigator.clipboard.writeText(e.value).catch(function(){document.execCommand("copy")})}catch(x){try{document.execCommand("copy")}catch(y){}}}
+var CK=["Saya sudah membaca materi K3 dan APD","Saya mengetahui fungsi setiap APD las","Saya dapat menyebutkan alat dan mesin las SMAW","Saya dapat membaca kode elektroda E6013","Saya mengetahui cara mengatur arus sesuai elektroda","Saya memahami sudut dan gerakan elektroda","Saya dapat mengenali cacat las dan penyebabnya","Saya siap melakukan praktik di bengkel dengan APD lengkap"];
+var st={ck:[],qz:{}};
+try{st=JSON.parse(localStorage.getItem("emodul")||"")||st}catch(e){}
+function save(){try{localStorage.setItem("emodul",JSON.stringify(st))}catch(e){}}
+C.ready=function(){var h='<h2>Cek Kesiapan Praktik</h2><div class="card"><p>Centang pernyataan yang sudah kamu kuasai.</p>';
+CK.forEach(function(t,i){h+='<label class="ck"><input type="checkbox" '+(st.ck[i]?'checked':'')+' onchange="tg('+i+',this.checked)"><span>'+t+'</span></label>'});
+h+='<div class="bar" style="margin-top:14px"><i id="rb"></i></div><p id="rt" class="exp"></p></div>';return h;};
+function tg(i,v){st.ck[i]=v;save();rd()}
+function rd(){var n=st.ck.filter(Boolean).length,p=Math.round(n/CK.length*100),b=document.getElementById("rb");if(b)b.style.width=p+"%";
+var t=document.getElementById("rt");if(t)t.textContent=n+" dari "+CK.length+" tercapai ("+p+"%). "+(p==100?"Kamu siap praktik. Semangat!":p>=60?"Hampir siap, ulangi materi yang belum dikuasai.":"Pelajari kembali materi sebelum praktik.")}
+var Q=[
+["Fungsi utama topeng las dengan lensa shade 10–12 adalah …",["Menahan panas tangan","Melindungi mata dan wajah dari sinar busur","Menyaring asap las","Menerangi benda kerja"],1,"Lensa gelap menyaring sinar UV dan IR dari busur las."],
+["SMAW merupakan singkatan dari …",["Shielded Metal Arc Welding","Simple Metal Arc Welding","Steel Metal Active Welding","Shielded Metal Active Wire"],0,"SMAW = Shielded Metal Arc Welding."],
+["Pada elektroda E6013, angka “60” menunjukkan …",["Diameter 6,0 mm","Panjang 60 cm","Kekuatan tarik minimum 60 ksi","Arus 60 A"],2,"Dua angka pertama adalah kekuatan tarik dalam ksi."],
+["Arus yang terlalu besar dapat menyebabkan cacat …",["Overlap","Undercut","Penetrasi kurang","Terak terperangkap"],1,"Arus berlebih membuat tepi jalur las tergerus (undercut)."],
+["Kode posisi 1G menunjukkan pengelasan kampuh pada posisi …",["Datar","Horizontal","Vertikal","Atas kepala"],0,"Angka 1 = datar (flat)."],
+["Penyebab porositas yang paling umum adalah …",["Elektroda lembap","Sarung tangan kotor","Arus terlalu stabil","Pelat terlalu tebal"],0,"Elektroda lembap menghasilkan gas yang terjebak dalam logam las."],
+["Alat untuk melepas terak setelah pengelasan adalah …",["Tang jepit","Palu terak","Gerinda duduk","Kikir"],1,"Palu terak dipakai untuk melepas slag."],
+["Jarak busur yang ideal kira-kira sama dengan …",["Dua kali panjang elektroda","Diameter inti elektroda","Lebar benda kerja","Nol (menempel)"],1,"Busur terlalu panjang menimbulkan percikan dan porositas."]];
+C.quiz=function(){var h='<h2>Latihan Soal</h2>';
+Q.forEach(function(q,i){var a=st.qz[i];h+='<div class="card"><b>'+(i+1)+'. '+q[0]+'</b>';
+q[1].forEach(function(o,j){var c='opt';if(a!=null){if(j==q[2])c+=' ok';else if(j==a)c+=' no'}h+='<button class="'+c+'" '+(a!=null?'disabled':'')+' onclick="ans('+i+','+j+')">'+String.fromCharCode(65+j)+'. '+o+'</button>'});
+if(a!=null)h+='<div class="exp">'+(a==q[2]?'✔ Benar. ':'✘ Kurang tepat. ')+q[3]+'</div>';h+='</div>'});
+var d=Object.keys(st.qz).length,s=0;Q.forEach(function(q,i){if(st.qz[i]===q[2])s++});
+h+='<div class="card"><b>Skor: '+s+' / '+Q.length+'</b> <span class="exp">('+d+' soal dijawab)</span><br><button class="btn ghost" onclick="rq()">Ulangi Latihan</button></div>';return h;};
+function ans(i,j){st.qz[i]=j;save();var y=scrollY;show("quiz",1);scrollTo(0,y)}
+function rq(){st.qz={};save();show("quiz")}
+C.end=function(){return '<h2>Rangkuman &amp; Penutup</h2><div class="card"><ul><li>Gunakan APD lengkap dan periksa area kerja sebelum menyalakan mesin.</li><li>SMAW memakai busur listrik antara elektroda terbungkus dan benda kerja.</li><li>Pilih elektroda dan arus sesuai tebal pelat dan posisi.</li><li>Jaga jarak busur, sudut, dan kecepatan gerak agar jalur las rata.</li><li>Kenali penyebab cacat las agar dapat memperbaiki teknik.</li></ul></div>'+
+'<div class="card"><h3 style="margin-top:0">Daftar Pustaka</h3><ul class="exp"><li>American Welding Society. <i>Welding Handbook</i> (edisi terbaru).</li><li>Kementerian Pendidikan dan Kebudayaan. Buku teks Teknik Pengelasan SMK.</li><li>Wiryosumarto, H. &amp; Okumura, T. <i>Teknologi Pengelasan Logam</i>. Pradnya Paramita.</li><li>Panduan K3 dan lembar data keselamatan elektroda dari produsen.</li></ul></div><div class="tip">Tetap utamakan keselamatan. Selamat berpraktik!</div>';};
+var cur="home";
+function show(id,keep){cur=id;document.getElementById("app").innerHTML=C[id]();
+var bs=document.querySelectorAll("nav button");bs.forEach(function(b){b.classList.toggle("on",b.dataset.id==id)});
+if(id=="ready")rd();if(id=="home")prog();
+if(!keep){scrollTo(0,0);try{history.replaceState(null,"","#"+id)}catch(e){}}
+st.seen=st.seen||{};st.seen[id]=1;save()}
+function go(id){show(id)}
+function prog(){var n=Object.keys(st.seen||{}).length,p=Math.round(n/P.length*100),b=document.getElementById("pg");if(b)b.style.width=p+"%";var t=document.getElementById("pgt");if(t)t.textContent=n+" dari "+P.length+" bagian dibuka ("+p+"%)"}
+document.getElementById("nav").innerHTML=P.map(function(p){return '<button data-id="'+p.id+'" onclick="go(\''+p.id+'\')"><span>'+p.ic+'</span>'+p.t+'</button>'}).join("");
+var h=(location.hash||"").slice(1);show(C[h]?h:"home");
+</script>
+</body>
+</html>
